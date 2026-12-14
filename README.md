@@ -1,4 +1,4 @@
-# ShinyColors-AI
+# ShinyColors-AI-Translate
 
 个人自用的《偶像大师 ShinyColors》AI 剧情译文源，供上游汉化插件 `biuuu/ShinyColors` 通过 `ai_host` 读取。
 
